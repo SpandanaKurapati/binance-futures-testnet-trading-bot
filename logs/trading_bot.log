@@ -1,0 +1,15 @@
+2026-07-01 15:10:12,845 | INFO | ========== Trading Bot Started ==========
+2026-07-01 15:10:13,624 | INFO | MARKET Order Request -> Symbol: BTCUSDT, Side: BUY, Quantity: 0.001
+2026-07-01 15:10:15,155 | INFO | MARKET Order Response -> {}
+2026-07-01 15:14:30,339 | INFO | ========== Trading Bot Started ==========
+2026-07-01 15:14:30,924 | INFO | MARKET Order Request -> Symbol: BTCUSDT, Side: BUY, Quantity: 0.001
+2026-07-01 15:14:31,994 | INFO | MARKET Order Response -> {}
+2026-07-01 15:24:20,950 | INFO | ========== Trading Bot Started ==========
+2026-07-01 15:24:21,843 | INFO | MARKET Order Request -> Symbol: BTCUSDT, Side: BUY, Quantity: 0.001
+2026-07-01 15:24:22,414 | ERROR | MARKET Order Error -> APIError(code=-2019): Margin is insufficient.
+2026-07-01 15:44:56,810 | INFO | ========== Trading Bot Started ==========
+2026-07-01 15:44:57,820 | INFO | MARKET Order Request -> Symbol: BTCUSDT, Side: BUY, Quantity: 0.001
+2026-07-01 15:44:58,577 | INFO | MARKET Order Response -> {'orderId': 18211464977, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd661c3d9afd97b3aaa6c74', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782900900007}
+2026-07-01 21:07:59,654 | INFO | ========== Trading Bot Started ==========
+2026-07-01 21:08:00,622 | INFO | LIMIT Order Request -> Symbol: BTCUSDT, Side: SELL, Quantity: 0.001, Price: 150000.0
+2026-07-01 21:08:01,597 | INFO | LIMIT Order Response -> {'orderId': 18267979358, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7a089309e32ae98ad82850', 'price': '150000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782920281539}
